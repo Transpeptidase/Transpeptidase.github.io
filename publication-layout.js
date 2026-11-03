@@ -1,8 +1,9 @@
-// Fit a single author line while keeping Qing Wang visible.
+// Show full author lists on mobile; fit expandable summaries on larger screens.
 (() => {
   const list = document.getElementById('paper-list');
   if (!list) return;
   const states = new WeakMap();
+  const mobile = window.matchMedia('(max-width: 767px)');
   let frame, nextId = 0;
   function renderNames(target, names) {
     target.replaceChildren();
@@ -73,6 +74,10 @@
         button.textContent = state.expanded ? 'Show less' : 'Show all';
         button.hidden = true;
         renderNames(text, names);
+        if (mobile.matches) {
+          authors.classList.add('needs-wrap');
+          return;
+        }
         if (state.expanded) { button.hidden = false; return; }
         // Short lists stay complete; never omit one or two names just to fit a line.
         if (names.length <= 8) {
@@ -118,6 +123,7 @@
     });
   }
   new ResizeObserver(update).observe(list);
+  mobile.addEventListener('change', update);
   new MutationObserver(records => {
     if (records.some(record => [...record.addedNodes].some(node =>
       node.nodeType === 1 && (node.matches('li, ul') || node.querySelector('li'))
