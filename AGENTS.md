@@ -73,7 +73,7 @@ Never manually edit `index.html` — it is overwritten on every build.
 - 在可用宽度内优先显示至少 10 位实际作者；10 位是空间允许时的目标，不是硬性下限。空间不足可以少于 10 位，不为凑满 10 位强制换行。为保留前 5 位、Qing Wang 与末尾作者，手机或较窄屏可换行。
 - 短名单（当前实现为 <=8 位）直接完整显示，避免 CacheChord 这类 6 人名单出现零碎省略。完整名单若本来能一行容纳，也直接全显。
 - 有省略时显示 Show all，展开后按原顺序显示全部作者，可用 Show less 收起。按钮采用浅灰底、细边框、深色文字及轻微圆角，不加立体阴影；保留悬停效果、键盘焦点和 aria-expanded。
-- Qing Wang 沿用主页高亮。当前作者名字不带通讯作者括号说明；星号仅保留 Tape in the Cloud 的 Fan Yang*、Qing Wang*，不要重新给其他条目添加本轮已删除的标记。
+- Qing Wang 沿用主页高亮。当前作者名字不带通讯作者括号说明；星号保留 Tape in the Cloud 的 Fan Yang*、Qing Wang*，以及 FAST'26 的 Qing Wang*、Fan Yang*（用户后续明确要求恢复）。其他本轮已删除的作者标记不恢复。
 - 验证静态首页与动态源页面的作者初始化；至少检查桌面、平板与手机宽度，无横向溢出，前 5 位与 Qing Wang 可见，展开后姓名与 JSON 完全一致，收起和键盘操作正常。
 
 本次内容约定：2027 年条目顺序为 NSDI → HPCA → DualDM → CacheChord → Beyond Overlap → NetMoE → TOS；新增六篇按纯文本处理，不沿用粘贴内容中的作者链接、额外加粗或斜体。TOS 年份与标记为 2027 / TOS'27。AlphaCu 作者以 ASE 官方页面为依据，末两位为 Minyi Guo、Jin Song Dong，第六位为 Sun Wu，主页统一姓名 Qing Wang。
