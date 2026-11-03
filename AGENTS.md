@@ -77,3 +77,5 @@ Never manually edit `index.html` — it is overwritten on every build.
 - 验证静态首页与动态源页面的作者初始化；至少检查桌面、平板与手机宽度，无横向溢出，前 5 位与 Qing Wang 可见，展开后姓名与 JSON 完全一致，收起和键盘操作正常。
 
 本次内容约定：2027 年条目顺序为 NSDI → HPCA → DualDM → CacheChord → Beyond Overlap → NetMoE → TOS；新增六篇按纯文本处理，不沿用粘贴内容中的作者链接、额外加粗或斜体。TOS 年份与标记为 2027 / TOS'27。AlphaCu 作者以 ASE 官方页面为依据，末两位为 Minyi Guo、Jin Song Dong，第六位为 Sun Wu，主页统一姓名 Qing Wang。
+
+后续更新：TOS'27 的 Tape in the Cloud 在会议/期刊行添加 `(Fast-tracked)`，复用 award 字段及已有加粗斜体样式。用户已要求补齐标题链接，覆盖本轮最初不加链接的处理：优先核验论文 PDF、DOI 或官方论文页，没有可核验论文链接时使用对应年份会议官网（期刊用期刊官网）。现有标题、作者顺序不因查找链接擅自更改。DOI 应核对标题及年份，不能仅凭近似搜索结果匹配；本地 paper.bib 中存在个别错误匹配，不应未经核验直接照搬。403 反爬不等同于链接失效，不因此随意替换已有权威链接。

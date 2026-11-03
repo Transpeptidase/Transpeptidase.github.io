@@ -16,7 +16,7 @@
     "venue": "The 24th USENIX Symposium on Networked Systems Design and Implementation",
     "short": "NSDI'27",
     "year": 2027,
-    "link": null
+    "link": "https://www.usenix.org/conference/nsdi27"
   },
   {
     "title": "Hardware/Software Co-Design for Efficient RPCs over Non-Cache-Coherent Shared CXL Memory",
@@ -34,7 +34,7 @@
     "venue": "The 33rd IEEE International Symposium on High-Performance Computer Architecture",
     "short": "HPCA'27",
     "year": 2027,
-    "link": null
+    "link": "https://conf.researchr.org/home/hpca-2027"
   },
   {
     "title": "DualDM: Accelerating Disaggregated Memory Applications by Prioritizing Contended Critical Sections",
@@ -48,7 +48,7 @@
     "venue": "The 32nd ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming",
     "short": "PPoPP'27",
     "year": 2027,
-    "link": null
+    "link": "https://conf.researchr.org/home/ppopp-2027"
   },
   {
     "title": "CacheChord: Unleashing the Internal Parallelism for LLM serving on Flash Storage",
@@ -63,7 +63,7 @@
     "venue": "The 32nd ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming",
     "short": "PPoPP'27",
     "year": 2027,
-    "link": null
+    "link": "https://conf.researchr.org/home/ppopp-2027"
   },
   {
     "title": "Beyond Overlap: Hierarchical Graph Abstraction for Out-of-Core Vector Search",
@@ -84,7 +84,7 @@
     "venue": "Proceedings of European Conference on Computer Systems",
     "short": "EuroSys'27",
     "year": 2027,
-    "link": null
+    "link": "https://2027.eurosys.org/"
   },
   {
     "title": "NetMoE: Orchestrating Fine-Grained Overlap for Efficient Distributed MoE Inference",
@@ -124,7 +124,7 @@
     "venue": "Proceedings of European Conference on Computer Systems",
     "short": "EuroSys'27",
     "year": 2027,
-    "link": null
+    "link": "https://wzbxpy.github.io/paper/EuroSys27-Zibo-NetMoE.pdf"
   },
   {
     "title": "Tape in the Cloud: A Cost-Efficient Archive Storage System",
@@ -152,7 +152,8 @@
     "venue": "ACM Transactions on Storage",
     "short": "TOS'27",
     "year": 2027,
-    "link": null
+    "link": "https://doi.org/10.1145/3849624",
+    "award": "Fast-tracked"
   },
   {
     "title": "Cost-efficient Archive Cloud Storage with Tape: Design and Deployment",
@@ -195,7 +196,7 @@
     "venue": "Proceedings of International Symposium on Computer Architecture",
     "short": "ISCA'26",
     "year": 2026,
-    "link": null
+    "link": "https://doi.org/10.1109/ISCA66397.2026.00153"
   },
   {
     "title": "Hera: Eliminating the I/O Tax of RAID on High-Capacity SSDs",
@@ -212,7 +213,7 @@
     "venue": "The 59th IEEE/ACM International Symposium on Microarchitecture",
     "short": "MICRO'26",
     "year": 2026,
-    "link": null
+    "link": "https://microarch.org/micro59/"
   },
   {
     "title": "AlphaCu: A Transformation-Driven Synthesis Framework for LLM-based GPU Kernel Generation",
@@ -233,7 +234,7 @@
     "venue": "The 41st IEEE/ACM International Conference on Automated Software Engineering",
     "short": "ASE'26",
     "year": 2026,
-    "link": null
+    "link": "https://doi.org/10.1145/3832783.3837433"
   },
   {
     "title": "Pegasus: A Data Center Network for Bare-Metal AI Cloud",
@@ -272,7 +273,7 @@
     "venue": "ACM SIGCOMM 2026 Conference",
     "short": "SIGCOMM'26",
     "year": 2026,
-    "link": null
+    "link": "https://doi.org/10.1145/3789240.3829186"
   },
   {
     "title": "Switch∆: Asynchronous Metadata Updating for Distributed Storage with In-Network Data Visibility",
@@ -287,7 +288,7 @@
     "venue": "The 42nd IEEE International Conference on Data Engineering",
     "short": "ICDE'26",
     "year": 2026,
-    "link": null,
+    "link": "https://doi.org/10.1109/ICDE65706.2026.00031",
     "code": null
   },
   {
@@ -311,7 +312,7 @@
     "venue": "ACM International Symposium on High-Performance Parallel and Distributed Computing",
     "short": "HPDC'26",
     "year": 2026,
-    "link": null
+    "link": "https://doi.org/10.1145/3806645.3807585"
   },
   {
     "title": "STAR: Decode-Phase Rescheduling for LLM Inference",
@@ -372,7 +373,8 @@
     ],
     "venue": "ACM Symposium on Cloud Computing",
     "short": "SoCC'25",
-    "year": 2025
+    "year": 2025,
+    "link": "https://doi.org/10.1145/3772052.3772237"
   },
   {
     "title": "Weaver: Efficient Multi-LLM Serving with Attention Offloading",
@@ -461,7 +463,7 @@
     "venue": "The 17th ACM Workshop on Hot Topics in Storage and File Systems",
     "short": "HotStorage'25",
     "year": 2025,
-    "link": null,
+    "link": "https://doi.org/10.1145/3736548.3737833",
     "code": null
   },
   {
@@ -477,7 +479,7 @@
     "venue": "The 22nd USENIX Conference on File and Storage Technologies",
     "short": "FAST'24",
     "year": 2024,
-    "link": "https://www.usenix.org/conference/fast24",
+    "link": "https://www.usenix.org/conference/fast24/presentation/yang-zhe",
     "code": "https://github.com/thustorage/TeRM",
     "award": "Invited for fast-tracked publication in ACM Transactions on Storage"
   },
@@ -507,7 +509,8 @@
     ],
     "venue": "Journal of Computer Research and Development (in Chinese)",
     "year": 2024,
-    "code": null
+    "code": null,
+    "link": "https://crad.ict.ac.cn/en/article/doi/10.7544/issn1000-1239.202330554"
   },
   {
     "title": "Replicating Persistent Memory Key-Value Stores with Efficient RDMA Abstraction",
@@ -534,7 +537,7 @@
     "short": "SIGMOD Record",
     "year": 2023,
     "code": "https://github.com/thustorage/Sherman",
-    "link": "https://sigmodrecord.org/2023/04/29/building-write-optimized-tree-indexes-on-disaggregated-memory/",
+    "link": "https://doi.org/10.1145/3604437.3604448",
     "award": "Invited"
   },
   {
@@ -609,7 +612,7 @@
     ],
     "venue": "Journal of Computer Research and Delevopment (in Chinese)",
     "year": 2023,
-    "link": null,
+    "link": "https://storage.cs.tsinghua.edu.cn/publications/%E5%9C%A8%E7%BD%91%E5%AD%98%E5%82%A8%E7%B3%BB%E7%BB%9F%E7%A0%94%E7%A9%B6%E7%BB%BC%E8%BF%B0.pdf",
     "code": null
   },
   {
@@ -624,7 +627,7 @@
     ],
     "venue": "SCIENTIA SINICA Informationis (in Chinese)",
     "year": 2023,
-    "link": "https://storage.cs.tsinghua.edu.cn/publications/分离式数据中心的存储系统研究进展.pdf",
+    "link": "https://doi.org/10.1360/SSI-2023-0034",
     "code": null
   },
   {
