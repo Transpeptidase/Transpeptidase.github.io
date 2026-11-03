@@ -39,6 +39,7 @@ Use `js_index.html` for live development (dynamic JS), then run the build to reg
 - **`js_index.html`** — the source of truth for page structure and content; loads `script.js` to dynamically render publications
 - **`index.html`** — auto-generated static output; do not edit directly
 - **`script.js`** — fetches `papers/publications.json` and builds the publication list DOM at runtime; stripped from the output during build
+- **`publication-layout.js`** — handles responsive author summaries and Show all / Show less; retained in the generated static page. Full ordered names are stored in `data-names`, so initialization must work for both the dynamic source and pre-rendered output.
 
 ### Content data
 - **`papers/publications.json`** — single source of truth for all publications. Each entry has: `title`, `authors` (array), `venue`, `short`, `year` (integer), `link`, and optional `code` and `award` fields. Publications are grouped by year (descending) in the rendered output. The author "Qing Wang" is bold/highlighted automatically.
@@ -60,3 +61,19 @@ To update publications: edit `papers/publications.json`, then run `bash build.sh
 To update page content (bio, research section, links, etc.): edit `js_index.html`, then run `bash build.sh`.
 
 Never manually edit `index.html` — it is overwritten on every build.
+
+## 已确认的展示规则（2026-11-03）
+
+后续维护以本节的最终规则为准；用户的新要求优先。
+
+- 桌面视口 >=1200px 时，页面最大宽度为 68rem（1088px）。论文区保留该宽度，确保当前 HPCA'27 标题在宽屏上一行显示。简介和 Research 正文（含列表）最大宽度为 54rem（864px），小节标题与分隔线仍按整体宽度布局。
+- 标题自然换行，不使用均衡换行（text-wrap: balance）、手工断行或强制整条标题不换行。
+- 作者区使用论文条目的完整可用宽度。此前“作者区不超过题目宽度 1.5 倍”的要求已撤销，不要恢复。
+- 作者收起摘要至少保留前 min(5, 作者总数) 位，并始终显示 Qing Wang；长名单保留最后 2–3 位，省略区用 …，不改变原始作者顺序、不重复姓名。
+- 在可用宽度内优先显示至少 10 位实际作者；10 位是空间允许时的目标，不是硬性下限。空间不足可以少于 10 位，不为凑满 10 位强制换行。为保留前 5 位、Qing Wang 与末尾作者，手机或较窄屏可换行。
+- 短名单（当前实现为 <=8 位）直接完整显示，避免 CacheChord 这类 6 人名单出现零碎省略。完整名单若本来能一行容纳，也直接全显。
+- 有省略时显示 Show all，展开后按原顺序显示全部作者，可用 Show less 收起。按钮采用浅灰底、细边框、深色文字及轻微圆角，不加立体阴影；保留悬停效果、键盘焦点和 aria-expanded。
+- Qing Wang 沿用主页高亮。当前作者名字不带通讯作者括号说明；星号仅保留 Tape in the Cloud 的 Fan Yang*、Qing Wang*，不要重新给其他条目添加本轮已删除的标记。
+- 验证静态首页与动态源页面的作者初始化；至少检查桌面、平板与手机宽度，无横向溢出，前 5 位与 Qing Wang 可见，展开后姓名与 JSON 完全一致，收起和键盘操作正常。
+
+本次内容约定：2027 年条目顺序为 NSDI → HPCA → DualDM → CacheChord → Beyond Overlap → NetMoE → TOS；新增六篇按纯文本处理，不沿用粘贴内容中的作者链接、额外加粗或斜体。TOS 年份与标记为 2027 / TOS'27。AlphaCu 作者以 ASE 官方页面为依据，末两位为 Minyi Guo、Jin Song Dong，第六位为 Sun Wu，主页统一姓名 Qing Wang。
