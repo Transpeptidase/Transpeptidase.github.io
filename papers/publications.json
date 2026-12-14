@@ -17,7 +17,8 @@
     "venue": "The 25th USENIX Conference on File and Storage Technologies",
     "short": "FAST'27",
     "year": 2027,
-    "link": "https://www.usenix.org/conference/fast27"
+    "link": "https://www.usenix.org/conference/fast27",
+    "code": "https://github.com/NJUSys-MemFabric/Pace"
   },
   {
     "title": "ns-GPU: Towards Fast Simulation for Large-Scale Networks with GPUs",
