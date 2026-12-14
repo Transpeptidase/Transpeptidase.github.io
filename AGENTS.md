@@ -66,7 +66,7 @@ Never manually edit `index.html` — it is overwritten on every build.
 
 后续维护以本节的最终规则为准；用户的新要求优先。
 
-2026-12-14：Services 仅展示会议学术服务，按年份倒序分组，列明 Program Committee / Area Chair；不展示期刊审稿列表。会议经历以已核验记录为准；用户明确不展示 ICPADS 和 ChinaSys 等经历，只选择较高水平会议，不把个人任职档案全部搬上主页。删除网页上的期刊审稿不表示删除个人资料中的历史记录。
+2026-12-14：Services 中使用简洁的 Program Committee 标签，每年一行，带组织名称。当前为“2027: ACM SOSP (light), USENIX OSDI (new-pc), USENIX FAST, SIGOPS ATC”“2026: SIGOPS ATC, ACM EuroSys (fall), ACM APSys”。APSys 2026 和 OSDI 的 new-pc 标记由用户本轮明确提供。ATC 从2026年起用 SIGOPS ATC，历史至2025年用 USENIX ATC；不因此新增未确认的年份经历。按年份倒序，不逐项罗列全称或角色，不展示期刊审稿。个人完整档案仍保留准确角色（如 SOSP Light PC）。用户明确不展示 ICPADS 和 ChinaSys，只选择较高水平会议。删除网页上的期刊审稿不表示删除个人资料中的历史记录。此简化版先本地预览；用户随后于2026-12-14明确要求“同步吧”，已授权将本版提交并推送。后续未确认的新改动仍先预览。
 
 - 桌面视口 >=1200px 时，页面最大宽度为 68rem（1088px）。论文区保留该宽度，确保当前 HPCA'27 标题在宽屏上一行显示。简介和 Research 正文（含列表）最大宽度为 54rem（864px），小节标题与分隔线仍按整体宽度布局。
 - 标题自然换行，不使用均衡换行（text-wrap: balance）、手工断行或强制整条标题不换行。
