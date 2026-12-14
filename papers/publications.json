@@ -217,7 +217,8 @@
     "venue": "Proceedings of International Symposium on Computer Architecture",
     "short": "ISCA'26",
     "year": 2026,
-    "link": "https://doi.org/10.1109/ISCA66397.2026.00153"
+    "link": "https://doi.org/10.1109/ISCA66397.2026.00153",
+    "code": "https://github.com/xmusys/fusa"
   },
   {
     "title": "Hera: Eliminating the I/O Tax of RAID on High-Capacity SSDs",
