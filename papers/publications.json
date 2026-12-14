@@ -1,5 +1,25 @@
 [
   {
+    "title": "Pace: Eliminating Coherence Churn in Partially-Coherent Shared CXL Memory",
+    "authors": [
+      "Qing Wang",
+      "Fan Yang",
+      "Hao Guo",
+      "Zhuohui Duan",
+      "Youmin Chen",
+      "Xiaojian Liao",
+      "Yuhao Zhang",
+      "Zhihang Tang",
+      "Chengying Huan",
+      "Guihai Chen",
+      "Chen Tian"
+    ],
+    "venue": "The 25th USENIX Conference on File and Storage Technologies",
+    "short": "FAST'27",
+    "year": 2027,
+    "link": "https://www.usenix.org/conference/fast27"
+  },
+  {
     "title": "ns-GPU: Towards Fast Simulation for Large-Scale Networks with GPUs",
     "authors": [
       "Songyue Liu",
